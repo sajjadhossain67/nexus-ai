@@ -56,8 +56,8 @@ Manage API keys for all providers, configure your default model and persona, and
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/sajjadhossain67/Custom-AI.git
-   cd Custom-AI
+   git clone https://github.com/sajjadhossain67/nexus-ai.git
+   cd nexus-ai
    ```
 
 2. Install dependencies:
